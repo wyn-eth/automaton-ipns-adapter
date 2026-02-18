@@ -1,0 +1,15 @@
+{
+  "name": "automaton-ipns-adapter",
+  "version": "0.1.0",
+  "description": "Standalone IPNS registry adapter for Automaton-compatible workflows",
+  "type": "module",
+  "bin": {
+    "automaton-ipns": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "publish": "node src/cli.js publish",
+    "register": "node src/cli.js register",
+    "resolve": "node src/cli.js resolve"
+  }
+}
